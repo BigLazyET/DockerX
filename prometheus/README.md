@@ -37,3 +37,10 @@ curl -X POST http://localhost:9090/-/reload
 ```yaml
 --web.enable-lifecycle
 ```
+
+### 最终访问地址
+| 服务 | 地址 |
+| --- | --- |
+| Prometheus UI | `http://localhost:9090` |
+| Prometheus Targets | `http://localhost:9090/targets` |
+| Grafana Prometheus 数据源 | `http://prometheus:9090` 或 `http://localhost:9090` |
