@@ -1,0 +1,7 @@
+/.env
+/warehouse/
+/metastore/
+/jars/
+/spark-events/
+/jobs/*
+!/jobs/smoke_test.py
