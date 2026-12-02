@@ -1,6 +1,7 @@
 services:
   mysql:
     image: mysql:8.0
+    restart: unless-stopped
     container_name: mysql-debezium-demo
     ports:
       - "3306:3306"
@@ -36,6 +37,7 @@ services:
 
   redpanda:
     image: redpandadata/redpanda:v24.2.9
+    restart: unless-stopped
     container_name: redpanda-debezium-demo
     command:
       [
@@ -56,6 +58,7 @@ services:
 
   debezium-connect:
     image: debezium/connect:2.7.3.Final
+    restart: unless-stopped
     container_name: debezium-connect-demols
     depends_on:
       mysql:
